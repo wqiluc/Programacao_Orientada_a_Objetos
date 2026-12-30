@@ -1,7 +1,7 @@
 package AV2;
 /* ================================================================
  *  POO - Exercícios de Exceções
- *  Fonte: pdf/POO - Exercícios exceções.pdf (Prof. Maurício Braga)
+ *  Fonte: AV2/pdf/POO - Exercícios exceções.pdf (Prof. Maurício Braga)
  * ================================================================
  *
  *  Todas as classes ficam neste arquivo. Cliente, Pilha e as
@@ -9,7 +9,7 @@ package AV2;
  *  public, precisa se chamar Excecoes (o nome do arquivo).
  *
  *  Para rodar, a partir da raiz do repositório:
- *      java POO/Excecoes.java
+ *      java AV2/Excecoes.java
  *
  *  A solução do professor está no fim do arquivo, em comentário.
  *

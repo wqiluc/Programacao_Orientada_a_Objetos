@@ -1,7 +1,7 @@
 package AV2;
 /* ================================================================
  *  POO - Exercícios de Exceções
- *  Fonte: pdf/POO - Exercícios exceções.pdf (Prof. Maurício Braga)
+ *  Fonte: AV2/pdf/POO - Exercícios exceções.pdf (Prof. Maurício Braga)
  * ================================================================
  *
  * ----------------------------------------------------------------

@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Status-Em%20estudo-yellow?style=for-the-badge" alt="Status"/>
 </p>
 
-> Material de estudo da AV2 de POO (prof. Maurício Braga). A **Parte 1** revisa o que vem da 1ª unidade e continua caindo, agora com exceções no lugar do `println` de erro. A **Parte 2** cobre os assuntos novos. A **Parte 3** é treino, com a resposta escondida: tente responder antes de abrir. Todos os trechos de código e todas as saídas deste arquivo foram compilados e executados (as regras do Java 17, versão da disciplina, conferidas com `javac --release 17`). Complementa as [Perguntas dos Slides](../../exércicios%20-%20POO%202/md/PERGUNTAS_Slides.md) e os exercícios em [`AV2/`](../).
+> Material de estudo da AV2 de POO (prof. Maurício Braga). A **Parte 1** revisa o que vem da 1ª unidade e continua caindo, agora com exceções no lugar do `println` de erro. A **Parte 2** cobre os assuntos novos. A **Parte 3** é treino, com a resposta escondida: tente responder antes de abrir. Todos os trechos de código e todas as saídas deste arquivo foram compilados e executados (as regras do Java 17, versão da disciplina, conferidas com `javac --release 17`). Complementa as [Perguntas dos Slides](../../AV1/exércicios%20-%20POO%202/md/PERGUNTAS_Slides.md) e os exercícios em [`AV2/`](../).
 
 <h2 align="left">🧭 Sumário: </h2>
 
@@ -167,7 +167,7 @@ public void setCodigo(int codigo)
 }
 ```
 
-| | AV1: `println` ([Usuario](../../exércicios%20-%20POO%202/java/2-Usuario/Usuario.java)) | AV2: `throw` ([Cliente](../Cliente.java)) |
+| | AV1: `println` ([Usuario](../../AV1/exércicios%20-%20POO%202/java/2-Usuario/Usuario.java)) | AV2: `throw` ([Cliente](../Cliente.java)) |
 |---|---|---|
 | Quem chamou fica sabendo? | Não: só aparece um texto na tela | Sim: recebe a exceção |
 | O objeto pode ficar inválido? | Sim (ex.: `nome` continua `null`) | Não: a atribuição nunca acontece |
@@ -190,8 +190,8 @@ A validação fica escrita **uma vez só**, e é impossível existir um `Cliente
 
 ### Só getter, só setter
 
-- **Somente leitura** (só getter): `saldo` da [ContaBancaria](../../exércicios%20-%20POO%202/java/3-ContaBancaria/ContaBancaria.java). Ele muda só por `depositar()` e `sacar()`, que têm regras.
-- **Somente escrita** (só setter): `senha` do [Usuario](../../exércicios%20-%20POO%202/java/2-Usuario/Usuario.java). Ela nunca sai do objeto; em vez de `getSenha()`, existe `autenticar(senha)`.
+- **Somente leitura** (só getter): `saldo` da [ContaBancaria](../../AV1/exércicios%20-%20POO%202/java/3-ContaBancaria/ContaBancaria.java). Ele muda só por `depositar()` e `sacar()`, que têm regras.
+- **Somente escrita** (só setter): `senha` do [Usuario](../../AV1/exércicios%20-%20POO%202/java/2-Usuario/Usuario.java). Ela nunca sai do objeto; em vez de `getSenha()`, existe `autenticar(senha)`.
 
 ### Getter de lista: devolva uma cópia
 
@@ -221,7 +221,7 @@ Compila sem erro nenhum, e `getNome()` devolve `null`. O certo é `this.nome = n
 
 <h2 align="left" id="3-sobrecarga">🏗️ 3. Sobrecarga de construtor</h2>
 
-Vários construtores na mesma classe, todos com o nome da classe, mas com **listas de parâmetros diferentes**. O Java escolhe qual rodar pelos argumentos passados no `new`. Base teórica: [2-Construtores.md](../../exércicios%20-%20POO/md/2-Construtores.md).
+Vários construtores na mesma classe, todos com o nome da classe, mas com **listas de parâmetros diferentes**. O Java escolhe qual rodar pelos argumentos passados no `new`. Base teórica: [2-Construtores.md](../../AV1/exércicios%20-%20POO/md/2-Construtores.md).
 
 ### O que diferencia uma sobrecarga
 
@@ -235,7 +235,7 @@ Vários construtores na mesma classe, todos com o nome da classe, mas com **list
 
 ### Encadeando com `this(...)`
 
-Mesma ideia do [4-Produto](../../exércicios%20-%20POO%202/java/4-Produto/Produto.java) e do [15-PedidoSobrecarga](../../exércicios%20-%20POO/java/15-PedidoSobrecarga/Pedido.java):
+Mesma ideia do [4-Produto](../../AV1/exércicios%20-%20POO%202/java/4-Produto/Produto.java) e do [15-PedidoSobrecarga](../../AV1/exércicios%20-%20POO/java/15-PedidoSobrecarga/Pedido.java):
 
 ```java
 public class Produto
@@ -314,7 +314,7 @@ new Ponto('a', 'b');   // Ponto(int, int):       char é promovido para int!
 new Ponto("origem");   // Ponto(String)
 ```
 
-Primeiro o Java procura o encaixe exato; se não houver, aceita **promoção** (alargamento `char → int → long → float → double`), a mesma da [pergunta 5 da AV1](../../exércicios%20-%20POO%202/md/PERGUNTAS_Slides.md).
+Primeiro o Java procura o encaixe exato; se não houver, aceita **promoção** (alargamento `char → int → long → float → double`), a mesma da [pergunta 5 da AV1](../../AV1/exércicios%20-%20POO%202/md/PERGUNTAS_Slides.md).
 
 ---
 
@@ -381,7 +381,7 @@ a.equals(b);              // true:  compara o conteúdo
 cupom.equals("DESC10");   // NullPointerException se cupom == null
 ```
 
-O truque do literal na frente está no [Ingresso.java](../../exércicios%20-%20POO%202/java/5-Ingresso/Ingresso.java).
+O truque do literal na frente está no [Ingresso.java](../../AV1/exércicios%20-%20POO%202/java/5-Ingresso/Ingresso.java).
 
 | Com `String s = "   ";` | Resultado | Uso |
 |---|---|---|
@@ -607,7 +607,7 @@ String n = nomes.get(0);             // ✅ sem cast
 
 Letras por convenção: `T` (Type), `E` (Element), `K` (Key), `V` (Value), `N` (Number).
 
-### 1) Classe genérica ([17-Caixa](../../exércicios%20-%20POO/java/17-Caixa/Caixa.java))
+### 1) Classe genérica ([17-Caixa](../../AV1/exércicios%20-%20POO/java/17-Caixa/Caixa.java))
 
 ```java
 public class Caixa<T>
@@ -632,7 +632,7 @@ c.guardar("oi");
 String s = c.retirar();   // sem cast
 ```
 
-### 2) Mais de um tipo ([18-Par](../../exércicios%20-%20POO/java/18-Par/Par.java))
+### 2) Mais de um tipo ([18-Par](../../AV1/exércicios%20-%20POO/java/18-Par/Par.java))
 
 ```java
 public class Par<K, V>
@@ -662,7 +662,7 @@ class CaixaDeTexto implements Caixa<String> { ... }   // fixa o tipo: T vira Str
 
 Na segunda forma, os métodos implementados ficam `public void guardar(String item)` e `public String retirar()`.
 
-### 4) Método genérico ([7-Repositorio](../../exércicios%20-%20POO%202/java/7-Repositorio/Repositorio.java))
+### 4) Método genérico ([7-Repositorio](../../AV1/exércicios%20-%20POO%202/java/7-Repositorio/Repositorio.java))
 
 ```java
 // o <T> antes do retorno declara um T só deste método
@@ -697,7 +697,7 @@ maior("banana", "abacaxi");   // "banana" (ordem alfabética)
 
 Só com `<T>`, o compilador sabe apenas que `T` é um `Object`, e `Object` não tem `compareTo()`: erro de compilação. O `extends` garante que todo `T` tem aquele método. Dentro do `< >` usa-se `extends` até para interfaces (nunca `implements`):
 
-- `Repositorio<T extends Identificavel>` → pode chamar `item.getId()` ([7-Repositorio](../../exércicios%20-%20POO%202/java/7-Repositorio/Repositorio.java))
+- `Repositorio<T extends Identificavel>` → pode chamar `item.getId()` ([7-Repositorio](../../AV1/exércicios%20-%20POO%202/java/7-Repositorio/Repositorio.java))
 - `<T extends Comparable<T>> T maior(Estante<T> estante)` → pode chamar `compareTo()` ([Exercicio9](../Exercicio9.java))
 
 ### Wrappers e autoboxing
@@ -860,7 +860,7 @@ letras.removeIf(s -> s.equals("A"));   // ✅
 
 Também funciona um `for` clássico de trás para frente: `for (int i = lista.size() - 1; i >= 0; i--)`.
 
-**`contains`, `indexOf` e `remove(Object)` usam `equals()`:** se a sua classe não sobrescrever `equals()`, eles comparam **referência** (mesmo objeto na memória), não conteúdo (perguntas 38 e 39 das [Perguntas dos Slides](../../exércicios%20-%20POO%202/md/PERGUNTAS_Slides.md)).
+**`contains`, `indexOf` e `remove(Object)` usam `equals()`:** se a sua classe não sobrescrever `equals()`, eles comparam **referência** (mesmo objeto na memória), não conteúdo (perguntas 38 e 39 das [Perguntas dos Slides](../../AV1/exércicios%20-%20POO%202/md/PERGUNTAS_Slides.md)).
 
 **Posição inexistente:** `new ArrayList<String>().get(0)` → `IndexOutOfBoundsException: Index 0 out of bounds for length 0`.
 
@@ -870,7 +870,7 @@ Também funciona um `for` clássico de trás para frente: `for (int i = lista.si
 
 <h2 align="left" id="8-excecoes">💥 8. Exceções</h2>
 
-Exceção é um **objeto** que representa um erro em tempo de execução. Quando ela é **lançada** (`throw`), o fluxo normal para na hora e o Java procura, subindo pelos métodos que fizeram a chamada, um `catch` que trate aquele tipo. Se ninguém tratar, o programa termina e imprime o *stack trace*. Material base: [POO - Exercícios exceções.pdf](../../pdf/POO%20-%20Exercícios%20exceções.pdf).
+Exceção é um **objeto** que representa um erro em tempo de execução. Quando ela é **lançada** (`throw`), o fluxo normal para na hora e o Java procura, subindo pelos métodos que fizeram a chamada, um `catch` que trate aquele tipo. Se ninguém tratar, o programa termina e imprime o *stack trace*. Material base: [POO - Exercícios exceções.pdf](../pdf/POO%20-%20Exercícios%20exceções.pdf).
 
 ### Hierarquia
 
@@ -1119,7 +1119,7 @@ Uma **thread** é uma linha de execução dentro do programa. Todo programa Java
 | Memória | própria, isolada | **compartilhada** com as outras threads do processo |
 | Custo | pesado | leve |
 
-Onde aparece: o loop do jogo no seu [a.java](../../a.java) (Demon Attack), servidores (o Tomcat do Spring atende cada requisição numa thread), downloads, telas que não podem travar.
+Onde aparece: o loop do jogo no seu [a.java](https://github.com/wqiluc/Programacao_Orientada_a_Objetos/blob/cb1486b/a.java) (Demon Attack), servidores (o Tomcat do Spring atende cada requisição numa thread), downloads, telas que não podem travar.
 
 ### Três jeitos de criar
 
@@ -1178,7 +1178,7 @@ t.start();
 | Separação | a tarefa **é** a thread | a tarefa fica separada de quem a executa |
 | Quando usar | exemplos simples | quase sempre |
 
-> **Exemplo real no repositório:** o [a.java](../../a.java) declara `public class a extends Canvas implements Runnable`. Como ele **já herda de `Canvas`** (e Java não tem herança múltipla), o único jeito de virar uma thread é pelo `Runnable`. Depois ele faz `new Thread(this).start();`, passando a si mesmo como tarefa, e o `run()` vira o loop do jogo.
+> **Exemplo real no repositório:** o [a.java](https://github.com/wqiluc/Programacao_Orientada_a_Objetos/blob/cb1486b/a.java) declara `public class a extends Canvas implements Runnable`. Como ele **já herda de `Canvas`** (e Java não tem herança múltipla), o único jeito de virar uma thread é pelo `Runnable`. Depois ele faz `new Thread(this).start();`, passando a si mesmo como tarefa, e o `run()` vira o loop do jogo.
 
 ### `start()` × `run()` (pegadinha nº 1)
 
@@ -1344,7 +1344,7 @@ Correção: `public synchronized void incrementar()`. Assim só **uma thread por
 5. Dependência **Spring Web**
 6. Escolher a pasta e abrir o projeto no VS Code
 
-Pré-requisitos: JDK ([adoptium.net](https://adoptium.net)), VS Code, Git e as extensões **Extension Pack for Java** e **Spring Boot Extension Pack**. Roteiro completo: [Criando um primeiro projeto Spring Boot.txt](../../pdf/Criando%20um%20primeiro%20projeto%20Spring%20Boot.txt). (O [pom.xml](../../pom.xml) deste repositório está na 3.5.6; as anotações que caem na prova são as mesmas nas duas versões.)
+Pré-requisitos: JDK ([adoptium.net](https://adoptium.net)), VS Code, Git e as extensões **Extension Pack for Java** e **Spring Boot Extension Pack**. Roteiro completo: [Criando um primeiro projeto Spring Boot.txt](../pdf/Criando%20um%20primeiro%20projeto%20Spring%20Boot.txt). (O [pom.xml](../../pom.xml) deste repositório está na 3.5.6; as anotações que caem na prova são as mesmas nas duas versões.)
 
 ### Estrutura gerada
 
@@ -1840,7 +1840,7 @@ O primeiro `catch` já pega tudo que é `Exception`, inclusive `IllegalArgumentE
 **29. `extends Thread` ou `implements Runnable`?**
 <details><summary>Resposta</summary>
 
-Os dois funcionam, mas `Runnable` é o preferido: a classe continua livre para herdar de outra (Java não tem herança múltipla) e a tarefa fica separada de quem a executa. Ex.: `a extends Canvas implements Runnable` no [a.java](../../a.java).
+Os dois funcionam, mas `Runnable` é o preferido: a classe continua livre para herdar de outra (Java não tem herança múltipla) e a tarefa fica separada de quem a executa. Ex.: `a extends Canvas implements Runnable` no [a.java](https://github.com/wqiluc/Programacao_Orientada_a_Objetos/blob/cb1486b/a.java).
 </details>
 
 **30. Qual a diferença entre `start()` e `run()`?**

@@ -1,7 +1,7 @@
 <h1 align="center">Perguntas Teóricas — Slides de POO <br>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp; </h1>
 
-> Baseadas nos slides do prof. Maurício Braga (pasta `pdf/`). Tente responder antes de abrir a resposta.
+> Baseadas nos slides do prof. Maurício Braga (pasta [`AV1/pdf/`](../../pdf/)). Tente responder antes de abrir a resposta.
 
 ### Introdução ao Java
 

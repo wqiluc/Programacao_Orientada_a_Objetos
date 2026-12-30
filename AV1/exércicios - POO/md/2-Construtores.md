@@ -73,6 +73,6 @@ soltos logo após o `new`. Vale conferir como isso aparece combinado com
 encapsulamento (atributos `private` + *getters*/*setters*) em
 [`5-Pedido`](../java/5-Pedido/Pedido.java),
 [`6-Veiculo`](../java/6-Veiculo/Veiculo.java) e
-[`7-Candidato`](../java/7-Candidato/Candidato.java) — e o caso particular de
+[`7-Candidato`](../java/7-Candidato/Candidato2026.java) — e o caso particular de
 um construtor **privado**, usado para impedir instanciação, em
 [`4-CalculadoraMatematica`](../java/4-CalculadoraMatematica/CalculadoraMatematica.java).
