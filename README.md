@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/POO_header.png" alt="Programação Orientada a Objetos - CESAR School - Prof. Maurício da Motta Braga" width="100%"/>
+  <img src="img/POO_header.png" alt="Programação Orientada a Objetos - CESAR School - Prof. Maurício da Motta Braga" width="510"/>
 </p>
 
 <h1 align="center">Programação Orientada à Objetos (POO - Java) <br>
