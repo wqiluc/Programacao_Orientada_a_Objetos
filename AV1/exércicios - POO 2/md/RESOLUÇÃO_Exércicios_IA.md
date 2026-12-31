@@ -1,23 +1,41 @@
-<h1 align="center">Resolução — Exercícios de POO (IA) <br>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp; </h1>
+<h1 align="center">
+  AV1 · Resolução dos Exercícios Extras
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
+       width="32"
+       style="vertical-align: middle;" alt="Java">
+</h1>
 
-> Os enunciados completos estão comentados em cada arquivo da pasta `java/`.
-> Quando um exercício tem mais de uma classe, elas estão no mesmo arquivo (só a principal é `public`).
+<h3 align="center">7 exercícios de POO gerados com IA 🤖</h3>
 
-| # | Exercício | Tema |
-|---|-----------|------|
-| 1 | [Carro](../java/1-Carro/Carro.java) | Classes, atributos e métodos (básico) |
-| 2 | [Usuario](../java/2-Usuario/Usuario.java) | Encapsulamento com getters e setters (validação) |
-| 3 | [ContaBancaria](../java/3-ContaBancaria/ContaBancaria.java) | Encapsulamento: atributo somente leitura |
-| 4 | [Produto](../java/4-Produto/Produto.java) | Sobrecarga de construtores com this(...) |
-| 5 | [Ingresso](../java/5-Ingresso/Ingresso.java) | Sobrecarga de métodos + atributo static |
-| 6 | [Funcionario](../java/6-Funcionario/Funcionario.java) | Herança + @Override + super |
+<p align="center">
+    <img src="https://img.shields.io/badge/-Java-111827?style=for-the-badge&logo=openjdk&logoColor=E76F00" height="28" alt="Java"/>
+    <img src="https://img.shields.io/badge/Avalia%C3%A7%C3%A3o-AV1-6f42c1?style=for-the-badge" alt="Avaliação"/>
+    <img src="https://img.shields.io/badge/Tema-Unidade%201-blue?style=for-the-badge" alt="Tema"/>
+    <img src="https://img.shields.io/badge/N%C3%ADvel-Fundamentos-orange?style=for-the-badge" alt="Nível"/>
+    <img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen?style=for-the-badge" alt="Status"/>
+</p>
 
-> Perguntas teóricas dos slides: [PERGUNTAS_Slides.md](PERGUNTAS_Slides.md)
+> Resolução dos exercícios extras da AV1. O enunciado completo está comentado no topo de cada arquivo `.java`. Quando um exercício tem mais de uma classe, todas ficam no mesmo arquivo, e só a principal é `public`.
+
+<h2 align="left">🧭 Sumário: </h2>
+
+| # | Resolução | Tema | Código |
+|---|---|---|---|
+| 1 | [Carro](#1-carro) | Classes, atributos e métodos (básico) | [Carro.java](../java/1-Carro/Carro.java) |
+| 2 | [Usuario](#2-usuario) | Encapsulamento com getters e setters (validação) | [Usuario.java](../java/2-Usuario/Usuario.java) |
+| 3 | [ContaBancaria](#3-contabancaria) | Encapsulamento: atributo somente leitura | [ContaBancaria.java](../java/3-ContaBancaria/ContaBancaria.java) |
+| 4 | [Produto](#4-produto) | Sobrecarga de construtores com `this(...)` | [Produto.java](../java/4-Produto/Produto.java) |
+| 5 | [Ingresso](#5-ingresso) | Sobrecarga de métodos + atributo `static` | [Ingresso.java](../java/5-Ingresso/Ingresso.java) |
+| 6 | [Funcionario](#6-funcionario) | Herança + `@Override` + `super` | [Funcionario.java](../java/6-Funcionario/Funcionario.java) |
+| 7 | [Repositorio](#7-repositorio) | Generics (classe genérica + tipo limitado + método genérico) | [Repositorio.java](../java/7-Repositorio/Repositorio.java) |
+
+📖 Para revisar a teoria: [perguntas dos slides](PERGUNTAS_Slides.md), com as respostas escondidas.
 
 ---
 
-## 1. Carro — Classes, atributos e métodos (básico)
+<h2 align="left" id="1-carro">🚗 1. Carro · Classes, atributos e métodos (básico)</h2>
+
+> Enunciado e código: [`Carro.java`](../java/1-Carro/Carro.java)
 
 ```java
 public class Carro
@@ -76,7 +94,9 @@ public class Carro
 
 ---
 
-## 2. Usuario — Encapsulamento com getters e setters (validação)
+<h2 align="left" id="2-usuario">👤 2. Usuario · Encapsulamento com getters e setters (validação)</h2>
+
+> Enunciado e código: [`Usuario.java`](../java/2-Usuario/Usuario.java)
 
 ```java
 public class Usuario
@@ -172,7 +192,9 @@ public class Usuario
 
 ---
 
-## 3. ContaBancaria — Encapsulamento: atributo somente leitura
+<h2 align="left" id="3-contabancaria">🏦 3. ContaBancaria · Encapsulamento: atributo somente leitura</h2>
+
+> Enunciado e código: [`ContaBancaria.java`](../java/3-ContaBancaria/ContaBancaria.java)
 
 ```java
 public class ContaBancaria
@@ -260,7 +282,9 @@ public class ContaBancaria
 
 ---
 
-## 4. Produto — Sobrecarga de construtores com this(...)
+<h2 align="left" id="4-produto">📦 4. Produto · Sobrecarga de construtores com this(...)</h2>
+
+> Enunciado e código: [`Produto.java`](../java/4-Produto/Produto.java)
 
 ```java
 public class Produto
@@ -352,7 +376,9 @@ public class Produto
 
 ---
 
-## 5. Ingresso — Sobrecarga de métodos + atributo static
+<h2 align="left" id="5-ingresso">🎟️ 5. Ingresso · Sobrecarga de métodos + atributo static</h2>
+
+> Enunciado e código: [`Ingresso.java`](../java/5-Ingresso/Ingresso.java)
 
 ```java
 public class Ingresso
@@ -431,7 +457,9 @@ public class Ingresso
 
 ---
 
-## 6. Funcionario — Herança + @Override + super
+<h2 align="left" id="6-funcionario">👔 6. Funcionario · Herança + @Override + super</h2>
+
+> Enunciado e código: [`Funcionario.java`](../java/6-Funcionario/Funcionario.java)
 
 ```java
 public class Funcionario
@@ -510,7 +538,9 @@ class Gerente extends Funcionario
 
 ---
 
-## 7. Repositorio — Generics (classe genérica + tipo limitado + método genérico)
+<h2 align="left" id="7-repositorio">🗄️ 7. Repositorio · Generics (classe genérica + tipo limitado + método genérico)</h2>
+
+> Enunciado e código: [`Repositorio.java`](../java/7-Repositorio/Repositorio.java)
 
 ```java
 import java.util.ArrayList;

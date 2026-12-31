@@ -1,9 +1,32 @@
-<h1 align="center">Perguntas Teóricas — Slides de POO <br>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp; </h1>
+<h1 align="center">
+  AV1 · Perguntas Teóricas
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
+       width="32"
+       style="vertical-align: middle;" alt="Java">
+</h1>
 
-> Baseadas nos slides do prof. Maurício Braga (pasta [`AV1/pdf/`](../../pdf/)). Tente responder antes de abrir a resposta.
+<h3 align="center">50 perguntas dos slides, com respostas escondidas ❓</h3>
 
-### Introdução ao Java
+<p align="center">
+    <img src="https://img.shields.io/badge/-Java-111827?style=for-the-badge&logo=openjdk&logoColor=E76F00" height="28" alt="Java"/>
+    <img src="https://img.shields.io/badge/Avalia%C3%A7%C3%A3o-AV1-6f42c1?style=for-the-badge" alt="Avaliação"/>
+    <img src="https://img.shields.io/badge/Tema-Unidade%201-blue?style=for-the-badge" alt="Tema"/>
+    <img src="https://img.shields.io/badge/N%C3%ADvel-Revis%C3%A3o-orange?style=for-the-badge" alt="Nível"/>
+    <img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen?style=for-the-badge" alt="Status"/>
+</p>
+
+> Perguntas baseadas nos slides do prof. Maurício Braga (pasta [`AV1/pdf/`](../../pdf/)). Tente responder antes de abrir a resposta.
+
+<h2 align="left">🧭 Sumário: </h2>
+
+1. [Introdução ao Java](#1-introducao) · perguntas 1 a 7
+2. [Classes e Objetos](#2-classes) · perguntas 8 a 21
+3. [Abstração e Encapsulamento](#3-encapsulamento) · perguntas 22 a 31
+4. [Herança](#4-heranca) · perguntas 32 a 40
+5. [Polimorfismo](#5-polimorfismo) · perguntas 41 a 50
+6. [Na prática: os exercícios em código](#6-pratica)
+
+<h2 align="left" id="1-introducao">☕ 1. Introdução ao Java</h2>
 
 **1. Por que usar Java? Cite algumas características da linguagem.**
 <details><summary>Resposta</summary>
@@ -60,7 +83,7 @@ Numa operação com tipos diferentes, o Java converte o operando "mais curto" pa
 É a região onde ela existe. Cada bloco `{ }` define um escopo: uma variável declarada dentro de um bloco só pode ser usada nele e nos blocos internos a ele.
 </details>
 
-### Classes e Objetos
+<h2 align="left" id="2-classes">🧩 2. Classes e Objetos</h2>
 
 **8. O que é POO (Programação Orientada a Objetos)?**
 <details><summary>Resposta</summary>
@@ -170,7 +193,7 @@ class FuncionarioComissionado extends Funcionario {
 **Não.** O parâmetro na filha é `float` e na mãe é `double`, então não é uma sobrescrita (seria uma sobrecarga). Como tem `@Override`, o compilador acusa erro: *"method does not override or implement a method from a supertype"*.
 </details>
 
-### Abstração e Encapsulamento
+<h2 align="left" id="3-encapsulamento">🔒 3. Abstração e Encapsulamento</h2>
 
 **22. O que é Abstração?**
 <details><summary>Resposta</summary>
@@ -244,7 +267,7 @@ Constantes normalmente são `static final`, com nome em maiúsculas: `public sta
 São agrupamentos de classes relacionadas (viram pastas e subpastas). Declara-se com `package br.cesarschool.poo;` no topo do arquivo. Para usar classes de outro pacote, usa-se `import`; as classes do "core" (`java.lang`, ex.: `String`, `Math`) já vêm importadas. Boa prática: importar **classe a classe** (`import java.util.ArrayList;`) em vez de `import java.util.*;`.
 </details>
 
-### Herança
+<h2 align="left" id="4-heranca">🧬 4. Herança</h2>
 
 **32. O que é Herança? Qual palavra reservada usa?**
 <details><summary>Resposta</summary>
@@ -309,7 +332,7 @@ São métodos de `Object` que costumam ser sobrescritos:
 Cria famílias de classes com reuso de código, dá flexibilidade (novos subtipos podem ser usados onde a superclasse é usada) e facilita adicionar funcionalidades sem mexer na classe original.
 </details>
 
-### Polimorfismo
+<h2 align="left" id="5-polimorfismo">🎭 5. Polimorfismo</h2>
 
 **41. O que é Polimorfismo?**
 <details><summary>Resposta</summary>
@@ -411,3 +434,15 @@ Uma classe **deve** ser abstrata se tem (ou herda sem implementar) algum método
 
 Vantagens das interfaces: aumentam o reuso, reduzem o esforço de evolução e facilitam arquiteturas baseadas em componentes.
 </details>
+
+<h2 align="left" id="6-pratica">💻 6. Na prática: os exercícios em código</h2>
+
+| Conceito | Exercícios que usam |
+|---|---|
+| Classes, atributos e métodos | [1-Carro](../java/1-Carro/Carro.java) |
+| Encapsulamento e validação | [2-Usuario](../java/2-Usuario/Usuario.java) · [3-ContaBancaria](../java/3-ContaBancaria/ContaBancaria.java) |
+| Sobrecarga, `this(...)` e `static` | [4-Produto](../java/4-Produto/Produto.java) · [5-Ingresso](../java/5-Ingresso/Ingresso.java) |
+| Herança, `super` e `@Override` | [6-Funcionario](../java/6-Funcionario/Funcionario.java) |
+| Interface e generics | [7-Repositorio](../java/7-Repositorio/Repositorio.java) |
+
+As soluções estão na [resolução comentada](RESOLU%C3%87%C3%83O_Ex%C3%A9rcicios_IA.md).
